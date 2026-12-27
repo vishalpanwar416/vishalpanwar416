@@ -15,7 +15,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Hyderabad,_India-64748b?style=flat-square" alt="Location"/>
   <img src="https://img.shields.io/badge/2%2B_Years_Experience-64748b?style=flat-square" alt="Experience"/>
-  <img src="https://img.shields.io/badge/Open_to-Remote_%7C_US_%7C_Gulf-22c55e?style=flat-square" alt="Open to"/>
 </p>
 
 ---
@@ -90,32 +89,6 @@ I care about measurable outcomes — latency, uptime, deployment velocity — an
 ### Selected Work
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-#### [Table-Tap](https://table-tap-qr.vercel.app)
-*Contactless ordering platform with AI analytics*
-
-Production QR-based food ordering system with GPT-4 RAG analytics for restaurant operators.
-
-`React` `Node.js` `MongoDB` `OpenAI` `GCP` `Twilio`
-
-**Impact:** 80% faster order processing · 10K+ customers · 500+ concurrent orders at peak
-
-</td>
-<td width="50%" valign="top">
-
-#### [Freddy — Job Automation](https://github.com/vishalpanwar416/job-automation)
-*Autonomous job search & application pipeline*
-
-End-to-end agent: search → tailor resume → apply → cold email → track replies across major job boards.
-
-`Node.js` `Playwright` `SQLite` `LLM` `MCP` `Firebase`
-
-**Scale:** Multi-platform apply · ATS-tailored resumes · personalised outreach
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
