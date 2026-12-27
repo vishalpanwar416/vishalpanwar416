@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vishalpanwar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://vishalpanwar.in"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/vishalpanwar416"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vishalpanwar416@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://leetcode.com/vishalpanwar416"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
@@ -170,7 +170,7 @@ Multi-platform aggregation with async workers, caching, and real-time WebSocket 
 </p>
 
 <p align="center">
-  <a href="https://vishalpanwar.vercel.app"><img src="https://img.shields.io/badge/View_Portfolio-3b82f6?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://vishalpanwar.in"><img src="https://img.shields.io/badge/View_Portfolio-3b82f6?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/vishalpanwar416"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vishalpanwar416@gmail.com"><img src="https://img.shields.io/badge/vishalpanwar416@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
