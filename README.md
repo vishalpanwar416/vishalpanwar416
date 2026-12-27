@@ -21,7 +21,7 @@
 
 ### About
 
-Software engineer with **2+ years** of experience building **cloud-native microservices**, **observability-first platforms**, and **AI-powered automation systems**. Currently at **Bluecopa**, shipping Go and Next.js features to production. Previously built SRE infrastructure at scale and full-stack AI products for social analytics.
+Software engineer with **2+ years** of experience building **cloud-native microservices**, **observability-first platforms**, and **AI-powered automation systems**. Currently at **Bluecopa**, shipping Go and Next.js features to production. Previously built and ran cloud applications at **Cognizant**.
 
 I care about measurable outcomes — latency, uptime, deployment velocity — and clean system design over hype.
 
@@ -47,37 +47,19 @@ I care about measurable outcomes — latency, uptime, deployment velocity — an
 ### Experience
 
 **Software Development Engineer** · Bluecopa  
-`Mar 2026 – Present` · Remote, India
+`Oct 2025 – Present` · Hyderabad, India
 
-- Designed Go REST APIs with clean architecture, reducing **p95 latency by 40%** and supporting **1K+ RPS**
-- Shipped end-to-end Next.js + Go features on a bi-weekly production cadence
-- Integrated PostgreSQL and Redis caching, cutting repeat query load by **60%**
-- Improved Lighthouse scores to **95+** and deployment velocity by **50%**
-
-<br/>
-
-**Software Development Engineer (Contract)** · Discovr.ai  
-`Jan 2026 – Apr 2026` · Remote, India
-
-- Built an AI social analytics dashboard aggregating **10K+ daily signals** across 5+ platforms
-- Engineered Go/Python scrapers processing **50K+ posts/day** with fault-tolerant retry logic
-- Deployed Go (Gin) services on GCP Cloud Run with Terraform — **99.9% uptime**
-- Integrated LLM review agents, reducing manual analysis time by **70%**
+- Designed Go (Gin) REST APIs that cut **p95 latency by 40%** at **1K+ RPS**
+- Added Redis caching in front of PostgreSQL, reducing query load by **60%** at peak
+- Automated infrastructure and releases for 5+ services with Terraform, Jenkins and GitHub Actions, cutting deployment time by **85%**
+- Set **99.9%** availability targets with Prometheus and Grafana alerting, cutting alert resolution time by **45%**
+- Built disaster recovery: automated backups, scheduled restore drills and failover runbooks
+- Built event-driven services on NATS that scale on demand with KEDA
 
 <br/>
 
-**Software Engineer** · Implere Tech  
-`Oct 2025 – Feb 2026` · Hyderabad, India
-
-- Launched cloud-native infrastructure on **GCP, Kubernetes, and Terraform** with **99.9% uptime**
-- Automated CI/CD with Jenkins and Terraform, reducing deployment time by **85%**
-- Implemented Prometheus/Grafana observability — **45% faster** alert resolution
-- Optimized auto-scaling and cost monitoring, cutting operational overhead by **30%**
-
-<br/>
-
-**Programmer Analyst** · Cognizant Technology Solutions  
-`Dec 2024 – Sep 2025` · Bangalore, India
+**Programmer Analyst** (joined as an intern) · Cognizant Technology Solutions  
+`Jun 2024 – Sep 2025` · Bangalore, India
 
 - Built scalable applications on Azure serving **1K+ active users**
 - Containerized services with Docker/Kubernetes for zero-downtime rollouts
@@ -88,22 +70,6 @@ I care about measurable outcomes — latency, uptime, deployment velocity — an
 
 ### Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### Discovr.ai
-*AI-powered brand intelligence*
-
-Full-stack social analytics platform with LLM sentiment analysis and real-time dashboards.
-
-`Next.js` `Go` `PostgreSQL` `GCP` `Terraform` `Python`
-
-**Scale:** 50K+ posts/day · 10K+ daily social signals · 99.9% uptime
-
-</td>
-<td width="50%" valign="top">
-
 #### [E-Commerce Aggregator](https://github.com/vishalpanwar416/Scrapper)
 *Distributed price comparison engine*
 
@@ -112,10 +78,6 @@ Multi-platform aggregation with async workers, caching, and real-time WebSocket 
 `Node.js` `Redis` `Bull` `WebSockets` `Firebase`
 
 **Performance:** 500+ req/min · 99.5% success · 70% fewer external API calls
-
-</td>
-</tr>
-</table>
 
 ---
 
